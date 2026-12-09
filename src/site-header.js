@@ -6,6 +6,7 @@ const links = [
   ["https://github.com/tylina/tylina-skill", "Skill"],
   ["/download/#harness", bilingual("DSH 插件", "DSH Plugin")],
   ["/download/", bilingual("桌面下载", "Download")],
+  ["https://github.com/tylina/tylina", "GitHub"],
 ];
 
 // Render at build time so every route ships complete, identical navigation.

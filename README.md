@@ -2,7 +2,7 @@
 
 This repository contains the public website for [Tylina](https://tylina.github.io/), a document-first Typst editor for Web and desktop.
 
-The desktop application is proprietary software. This repository contains the public website and pins a compiled Web application artifact. It does not contain the Tylina application source code.
+The [Tylina application](https://github.com/tylina/tylina) is open source under MIT. This repository contains the public website and pins a compiled Web application artifact.
 
 ## Local preview
 
@@ -19,9 +19,10 @@ Run `npm test` before publishing. The site is a static Vite build; `main` is dep
 - Web editor: <https://tylina.github.io/app/>
 - Demo: <https://tylina.github.io/demo/>
 - Downloads: <https://github.com/tylina/tylina-issues/releases>
-- Feedback: <https://github.com/tylina/tylina-issues/issues/new/choose>
+- Source: <https://github.com/tylina/tylina>
+- Feedback: <https://github.com/tylina/tylina/issues/new/choose>
 
-Copyright © 2026 OrangeX4. All rights reserved.
+Website source is licensed under [MIT](LICENSE). Third-party assets retain their respective licenses.
 
 ## Web application builds
 

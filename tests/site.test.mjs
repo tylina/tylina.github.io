@@ -69,7 +69,7 @@ test("builds every public route with bilingual product copy", async () => {
   for (const page of [home, demo, download, acp]) {
     const navigation = page.match(/<div class="site-nav-links"[^>]*>([\s\S]*?)<\/div>/)[1];
     assert.deepEqual([...navigation.matchAll(/href="([^"]+)"/g)].map((match) => match[1]),
-      ["/", "/demo/", "https://github.com/tylina/tylina-skill", "/download/#harness", "/download/"]);
+      ["/", "/demo/", "https://github.com/tylina/tylina-skill", "/download/#harness", "/download/", "https://github.com/tylina/tylina"]);
     assert.match(navigation, /Overview/);
     assert.match(navigation, /概览/);
     assert.match(page, /href="\/download\/#harness"/);
@@ -211,10 +211,8 @@ test("publishes a stable update manifest that matches the download page", async 
   assert.match(download, new RegExp(`releases/download/v${manifest.version.replaceAll(".", "\\.")}/`));
 });
 
-test("does not claim that the proprietary desktop source is public", async () => {
+test("links to the public Tylina source and issue tracker", async () => {
   const home = await built("index.html");
-  assert.doesNotMatch(home, /github\.com\/(?:OrangeX4|tylina)\/tylina(?:[\"'/]|$)/i);
-  assert.doesNotMatch(home, /Tylina (?:is|remains) open[ -]?source/i);
-  assert.doesNotMatch(home, /open[ -]?source Typst desktop editor/i);
-  assert.match(home, /github\.com\/tylina\/tylina-issues/);
+  assert.match(home, /github\.com\/tylina\/tylina["']/i);
+  assert.match(home, /github\.com\/tylina\/tylina\/issues/);
 });
