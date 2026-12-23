@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.15.5",
+  "version": "0.15.6",
   "downloadUrl": "https://tylina.github.io/download/",
-  "releaseNotesUrl": "https://github.com/tylina/tylina-issues/releases/tag/v0.15.5",
+  "releaseNotesUrl": "https://github.com/tylina/tylina-issues/releases/tag/v0.15.6",
   "highlights": {
     "en": [
-      "Built-in Pi Agent on desktop: configure your own API endpoint, model, and key without installing an external CLI.",
-      "Support both Chat Completions and Responses APIs, with native document tools and compiler validation.",
-      "Restore local conversations offline or without an API key; securely store keys for this session or device."
+      "Built-in Pi is first in the desktop Agent picker, even without an API key.",
+      "Open model connection settings directly from the Pi entry; no external CLI required.",
+      "Existing external ACP preferences and conversation history remain available after upgrading."
     ],
     "zh-CN": [
-      "电脑版内置 Pi Agent，无需额外安装 CLI，即可配置 API 地址、模型与 Key。",
-      "支持 Chat Completions 和 Responses 两种 API 协议，可操作文档并进行编译验证。",
-      "断网或无 API Key 时仍可恢复本地会话，支持仅会话保存或设备安全存储 Key。"
+      "电脑版 Agent 选择器将内置 Pi 放在第一位，即使尚未配置 API Key。",
+      "从 Pi 入口直接进入模型连接设置，无需额外安装 CLI。",
+      "覆盖升级后保留原有外部 ACP Agent 设置和对话历史。"
     ]
   }
 }
