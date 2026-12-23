@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.15.3",
+  "version": "0.15.4",
   "downloadUrl": "https://tylina.github.io/download/",
-  "releaseNotesUrl": "https://github.com/tylina/tylina-issues/releases/tag/v0.15.3",
+  "releaseNotesUrl": "https://github.com/tylina/tylina-issues/releases/tag/v0.15.4",
   "highlights": {
     "en": [
-      "Fix Windows ARM64 installations that left Tylina.exe missing.",
-      "Improve Windows Settings layout and localize the source editor’s context menu.",
-      "Fix presenter fullscreen transitions."
+      "Restore all Electron locale resources to prevent localization-related renderer crashes.",
+      "Record local renderer-exit diagnostics and offer an explicit restart after a crash.",
+      "Verify full locale resource integrity in Windows installer acceptance."
     ],
     "zh-CN": [
-      "修复 Windows ARM64 安装后找不到 Tylina.exe 的问题。",
-      "改善 Windows 设置页布局，并支持源码编辑器右键菜单中文显示。",
-      "修复演讲者视图全屏切换问题。"
+      "恢复完整 Electron 语言资源，修复语言包缺失引发的渲染进程崩溃。",
+      "在渲染进程退出时记录本地诊断信息并提供明确的重启选项。",
+      "Windows 安装包验收新增完整语言资源校验。"
     ]
   }
 }
