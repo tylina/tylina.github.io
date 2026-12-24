@@ -203,6 +203,12 @@ test("publishes a stable update manifest that matches the download page", async 
   assert.equal(manifest.downloadUrl, "https://tylina.github.io/download/");
   assert.equal(manifest.releaseNotesUrl,
     `https://github.com/tylina/tylina-issues/releases/tag/v${manifest.version}`);
+  assert.equal(manifest.canonicalReleaseNotesUrl,
+    `https://github.com/tylina/tylina/releases/tag/v${manifest.version}`);
+  assert.doesNotMatch(download, /github\.com\/tylina\/tylina-issues\/releases/u);
+  const assets = [...download.matchAll(/href="(https:\/\/github\.com\/tylina\/tylina\/releases\/download\/[^"]+)"/gu)].map(match => match[1]);
+  assert.equal(new Set(assets).size, 11);
+  for (const url of assets) assert.ok(url.startsWith(`https://github.com/tylina/tylina/releases/download/v${manifest.version}/`));
   for (const language of ["en", "zh-CN"]) {
     assert.ok(manifest.highlights[language].length > 0);
     assert.ok(manifest.highlights[language].every((text) => typeof text === "string" && text.length > 0));

@@ -18,7 +18,8 @@ Run `npm test` before publishing. The site is a static Vite build; `main` is dep
 - Website: <https://tylina.github.io/>
 - Web editor: <https://tylina.github.io/app/>
 - Demo: <https://tylina.github.io/demo/>
-- Downloads: <https://github.com/tylina/tylina-issues/releases>
+- Downloads: <https://github.com/tylina/tylina/releases>
+- Historical releases: <https://github.com/tylina/tylina-issues/releases>
 - Source: <https://github.com/tylina/tylina>
 - Feedback: <https://github.com/tylina/tylina/issues/new/choose>
 

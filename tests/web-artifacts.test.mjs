@@ -9,6 +9,13 @@ import { measureDirectory, readVerifiedArtifact, retainWebAssets, validateWebArt
 test('the bundled font library fits bounded compressed and unpacked artifact budgets', async () => {
   const manifest = JSON.parse(await readFile(new URL('../web-app.json', import.meta.url)));
   assert.doesNotThrow(() => validateWebArtifact(manifest));
+  const canonical = { ...manifest, archive: { ...manifest.archive,
+    url: `https://github.com/tylina/tylina/releases/download/${manifest.tag}/tylina-web.tar.gz` } };
+  assert.doesNotThrow(() => validateWebArtifact(canonical));
+  for (const url of [`https://github.com/tylina/tylina-unofficial/releases/download/${manifest.tag}/tylina-web.tar.gz`,
+    `${canonical.archive.url}?unexpected=1`, canonical.archive.url.replace(manifest.tag, "web-incorrect")]) {
+    assert.throws(() => validateWebArtifact({ ...canonical, archive: { ...canonical.archive, url } }), /Invalid pinned/);
+  }
   assert.throws(() => validateWebArtifact({ ...manifest, archive: { ...manifest.archive, bytes: 384 * 1024 * 1024 + 1 } }));
   assert.throws(() => validateWebArtifact({ ...manifest, uncompressedBytes: 512 * 1024 * 1024 + 1 }));
 });
