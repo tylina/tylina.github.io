@@ -4,6 +4,7 @@
   "version": "0.15.6",
   "downloadUrl": "https://tylina.github.io/download/",
   "releaseNotesUrl": "https://github.com/tylina/tylina-issues/releases/tag/v0.15.6",
+  "canonicalReleaseNotesUrl": "https://github.com/tylina/tylina/releases/tag/v0.15.6",
   "highlights": {
     "en": [
       "Built-in Pi is first in the desktop Agent picker, even without an API key.",
